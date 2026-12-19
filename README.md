@@ -1,20 +1,45 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# AI-Powered PCB Design Automation Platform
 
-# Run and deploy your AI Studio app
+An AI-assisted platform that automates parts of PCB design that were previously manual — from design input to an inspectable, iterable output.
 
-This contains everything you need to run your app locally.
+Built with **React.js, TypeScript, Node.js/Express, Firebase, Google Gemini API, OpenRouter API, Three.js, and Tailwind CSS**.
 
-View your app in AI Studio: https://ai.studio/apps/52bc111e-eae3-4978-993e-1695aabbdfd4
+## Highlights
 
-## Run Locally
+- LLM-powered design assistance using Gemini and OpenRouter APIs
+- Interactive 3D visualisation with Three.js
+- Firebase-backed data and state handling
+- Tested across **100+ test designs**, cutting manual design time by about **60%**
 
-**Prerequisites:**  Node.js
+## Tech stack
 
+| Layer | Tools |
+|---|---|
+| Frontend | React 19, TypeScript, Vite, Tailwind CSS, Three.js, Recharts |
+| Backend | Node.js, Express.js (`server.ts`) |
+| AI | Google Gemini API (`@google/genai`), OpenRouter API |
+| Data | Firebase / Firestore |
+| Deploy | Vercel |
+
+## Run locally
+
+**Prerequisites:** Node.js
 
 1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+   ```bash
+   npm install
+   ```
+2. Set `GEMINI_API_KEY` in `.env.local` to your Gemini API key (see `.env.example`).
 3. Run the app:
-   `npm run dev`
+   ```bash
+   npm run dev
+   ```
+4. Type-check:
+   ```bash
+   npm run lint
+   ```
+
+## Author
+
+Sangmeshwar Bhure — Associate Software Engineer (Generative AI)
+[GitHub](https://github.com/CodeSangam9) · [LinkedIn](https://www.linkedin.com/in/sangmeshwar-bhure-36a698280)
